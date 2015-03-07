@@ -52,9 +52,7 @@ echo jiuqianjiubaijiushijiu | ./sample_console
 besides the default modules, it initializes an additional module `sample`.
 
 ```
-static const char* sample_modules[] = {
-  "core", "dict", "gears", "levers", "sample", NULL
-};
+static RIME_MODULE_LIST(sample_modules, "default", "sample");
 
 int main(int argc, char *argv[]) {
   // ...
